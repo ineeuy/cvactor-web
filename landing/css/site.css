@@ -166,9 +166,16 @@ a.pill:active{transform:scale(.96)}
 .facts{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 24px;margin-top:clamp(40px,5vw,64px);padding-top:28px;border-top:1px solid var(--line)}
 .facts dt{font-weight:600;font-size:clamp(56px,5.6vw,92px);line-height:.9;letter-spacing:-.06em;color:var(--blue)}
 .facts dd{font-size:16px;line-height:1.35;color:var(--gray);margin-top:10px;max-width:14em}
+.facts dd b{display:block;font-weight:600;font-size:clamp(20px,1.9vw,26px);line-height:1.1;letter-spacing:-.02em;color:var(--blue);margin-bottom:6px}
 .what__tile{position:relative;overflow:clip;background:var(--blue-l);border-radius:var(--r-xl);aspect-ratio:4/5;display:grid;place-items:center}
 .what__sheet{width:62%;rotate:4deg;border-radius:6px;box-shadow:16px 16px 0 var(--blue);margin-top:-14%}
 .obj--tarjeta{bottom:calc(-1 * var(--bleed));left:2%;width:78%}
+.obj--tarjeta>img{display:block;width:100%;height:auto}
+.card-mark{position:absolute;left:70.2%;top:29.6%;width:17%;aspect-ratio:1;translate:-50% -50%;rotate:-7.8deg;display:grid;place-items:center}
+.card-mark img{grid-area:1/1;display:block;width:100%;height:auto}
+.card-mark__icon{border-radius:22%;box-shadow:0 6px 18px rgba(11,11,11,.14)}
+.card-mark .card-mark__qr{display:none}
+@media (min-width:900px){html[data-launch="live"] .card-mark{width:23%}html[data-launch="live"] .card-mark .card-mark__qr{display:block;background:#fff;border-radius:10%;padding:5%}html[data-launch="live"] .card-mark .card-mark__icon{display:none}}
 @media (min-width:900px){.what__grid{grid-template-columns:1.25fr .75fr}.facts{grid-template-columns:repeat(4,1fr)}}
 
 .styles{position:relative;background:var(--blue);color:#fff;margin-top:clamp(60px,8vw,120px);overflow:clip}
