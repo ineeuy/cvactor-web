@@ -28,6 +28,9 @@
     })(el);
   }
   if (MOTION) {
+    // Parte baja de la página: más piezas que entran al hacer scroll.
+    $$('.band__text h2').forEach(function (el) { el.classList.add('split'); });
+    $$('.markets .sec-lead, .privacy__lead, .privacy__small, .band__text p, .band .cta, .final .cta, .plan li, .plans .note, .period, .faq details').forEach(function (el) { el.classList.add('rise'); });
     $$('.split').forEach(function (el) { wrapWords(el, 'w', true); });
     $$('.lit').forEach(function (el) { wrapWords(el, 'lw', false); el.classList.add('is-live'); });
     $$('.roll').forEach(function (el) {
@@ -40,6 +43,9 @@
     // escalonado de hermanos .rise
     $$('.facts, .mosaic, .mk-grid, .plans__grid, .pills, .cta').forEach(function (g) {
       $$('.rise', g).forEach(function (el, k) { el.style.setProperty('--d', (k * 110) + 'ms'); });
+    });
+    $$('.plan ul, .faq__list').forEach(function (g) {
+      $$('.rise', g).forEach(function (el, k) { el.style.setProperty('--d', (Math.min(k, 6) * 70) + 'ms'); });
     });
   }
 

@@ -165,8 +165,10 @@ a.pill:active{transform:scale(.96)}
 .js:not(.static) .lit.is-live em .lw.on{color:var(--blue)}
 .facts{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 24px;margin-top:clamp(40px,5vw,64px);padding-top:28px;border-top:1px solid var(--line)}
 .facts dt{font-weight:600;font-size:clamp(56px,5.6vw,92px);line-height:.9;letter-spacing:-.06em;color:var(--blue)}
-.facts dd{font-size:16px;line-height:1.35;color:var(--gray);margin-top:10px;max-width:14em}
-.facts dd b{display:block;font-weight:600;font-size:clamp(20px,1.9vw,26px);line-height:1.1;letter-spacing:-.02em;color:var(--blue);margin-bottom:6px}
+.facts>div{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.5em}
+.facts dd{display:contents}
+.facts dd b{font-weight:600;font-size:clamp(18px,1.7vw,24px);line-height:1.1;letter-spacing:-.02em;color:var(--blue)}
+.facts dd span{flex-basis:100%;font-size:16px;line-height:1.35;color:var(--gray);margin-top:10px;max-width:14em}
 .what__tile{position:relative;overflow:clip;background:var(--blue-l);border-radius:var(--r-xl);aspect-ratio:4/5;display:grid;place-items:center}
 .what__sheet{width:62%;rotate:4deg;border-radius:6px;box-shadow:16px 16px 0 var(--blue);margin-top:-14%}
 .obj--tarjeta{bottom:calc(-1 * var(--bleed));left:2%;width:78%}
@@ -422,7 +424,23 @@ a.pill:active{transform:scale(.96)}
   .js:not(.static) [data-peek="pop"]{transition:scale 1s var(--pop) .15s,rotate 1s var(--pop) .15s,opacity .5s}
     .js:not(.static) .roll .ch{translate:0 .5em;opacity:0;filter:blur(6px);transition:translate .7s var(--pop) var(--d),opacity .5s var(--d),filter .6s var(--d)}
   .js:not(.static) .roll.in .ch{translate:0 0;opacity:1;filter:none}
+    .js:not(.static) .faq details.rise{transition:opacity .9s var(--ease) var(--d,0ms),translate 1s var(--ease) var(--d,0ms),filter .9s var(--ease) var(--d,0ms),border-color .4s var(--ease),background-color .4s var(--ease),color .4s var(--ease),box-shadow .4s var(--ease)}
+  .js:not(.static) .mk.rise{transition:opacity .9s var(--ease) var(--d,0ms),translate 1s var(--ease) var(--d,0ms),filter .9s var(--ease) var(--d,0ms),transform .45s var(--ease),box-shadow .45s var(--ease)}
+  @media (hover:hover){
+    .mk:hover{transform:translateY(-8px) rotate(-.6deg);box-shadow:0 22px 40px -22px rgba(11,11,11,.35)}
+  }
+    @supports (animation-timeline:view()){
+    .js:not(.static) .band__bg img{animation:band-zoom linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
+    .js:not(.static) .final__card{animation:card-in linear both;animation-timeline:view();animation-range:entry 0% cover 38%}
+    .js:not(.static) .markets__box{animation:card-in linear both;animation-timeline:view();animation-range:entry 0% cover 22%}
+    .js:not(.static) .foot__mark{animation:mark-in linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+    .js:not(.static) .plan__big{animation:price-in linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
+  }
 }
+@keyframes band-zoom{from{scale:1.16}to{scale:1}}
+@keyframes card-in{from{scale:.92;opacity:.6}to{scale:1;opacity:1}}
+@keyframes mark-in{from{translate:0 45%;opacity:.15;letter-spacing:.14em}to{translate:0 0;opacity:1;letter-spacing:.06em}}
+@keyframes price-in{from{letter-spacing:.02em;opacity:.35}to{letter-spacing:-.06em;opacity:1}}
 @media (prefers-reduced-motion:reduce){
   .ticker__track{animation:none;flex-wrap:wrap;width:auto;justify-content:center;row-gap:10px;padding:0 16px}
   .ticker__track>:nth-child(n+21){display:none}
