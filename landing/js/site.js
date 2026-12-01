@@ -197,3 +197,14 @@
     if (e.key === 'Escape' && lang.open) { lang.open = false; lang.querySelector('summary').focus(); }
   });
 })();
+
+/* Preguntas frecuentes: una sola abierta a la vez. */
+(function () {
+  var items = Array.prototype.slice.call(document.querySelectorAll('.faq details'));
+  items.forEach(function (d) {
+    d.addEventListener('toggle', function () {
+      if (!d.open) return;
+      items.forEach(function (o) { if (o !== d) o.open = false; });
+    });
+  });
+})();

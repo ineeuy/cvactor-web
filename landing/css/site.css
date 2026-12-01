@@ -340,14 +340,23 @@ a.pill:active{transform:scale(.96)}
 .faq__head .h-xl{font-size:clamp(44px,5vw,88px)}
 .obj--faq{top:calc(-1 * var(--bleed));right:6%;width:clamp(170px,17vw,280px);z-index:1}
 .faq__list{display:grid;gap:10px}
-.faq details{background:#fff;border:1.5px solid var(--line);border-radius:24px;transition:border-color .3s,background .3s}
-.faq details[open]{border-color:var(--blue)}
-.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:22px 26px;font-weight:500;font-size:clamp(18px,1.5vw,22px);letter-spacing:-.02em;border-radius:24px}
+.faq details{background:#fff;border:1.5px solid var(--line);border-radius:24px;transition:border-color .4s var(--ease),background-color .4s var(--ease),color .4s var(--ease),box-shadow .4s var(--ease)}
+.faq details:not([open]):hover{border-color:var(--blue-m)}
+.faq details[open]{background:var(--blue);border-color:var(--blue);color:#fff;box-shadow:0 18px 40px -18px rgba(38,38,255,.55)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:20px 20px 20px 26px;font-weight:500;font-size:clamp(18px,1.5vw,22px);letter-spacing:-.02em;border-radius:24px}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"";flex:none;width:22px;height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M11 3v16M3 11h16' stroke='%232626FF' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/100% no-repeat}
-.faq details[open] summary::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M3 11h16' stroke='%232626FF' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E")}
+.faq summary::after{content:"";flex:none;width:40px;height:40px;border-radius:50%;background:var(--blue-l) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M11 3v16M3 11h16' stroke='%232626FF' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/16px no-repeat;transition:rotate .5s var(--ease),background-color .4s var(--ease)}
+.faq summary{transition:color .3s var(--ease)}
+.faq details:not([open]) summary:hover{color:var(--blue)}
+.faq details:not([open]) summary:hover::after{background-color:var(--blue-m)}
+.faq details[open] summary::after{rotate:135deg;background-color:#fff}
+.faq details[open] summary:focus-visible{outline-color:#fff}
 .faq details>div{padding:0 26px 24px}
 .faq details p{color:var(--gray);font-size:17px;max-width:38em}
+.faq details[open] p{color:rgba(255,255,255,.88)}
+.faq details[open]>div{animation:faq-in .5s var(--ease) both}
+@keyframes faq-in{from{opacity:0;translate:0 -8px}}
+@media (prefers-reduced-motion:reduce){.faq details[open]>div{animation:none}.faq summary::after{transition:none}}
 @supports (interpolate-size:allow-keywords){
   .faq{interpolate-size:allow-keywords}
   .faq details::details-content{block-size:0;overflow:clip;transition:block-size .45s var(--ease),content-visibility .45s allow-discrete}
