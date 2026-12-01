@@ -1,61 +1,390 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-launch="soon">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CV Actor · Your acting resume, ready in minutes.</title>
-<meta name="description" content="Build your casting resume for acting, commercials and voiceover on your iPhone, with 7 styles and the details each country asks for. No account: your data and photos stay on your phone.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CV Actor · Your acting resume, ready in minutes</title>
+<meta name="description" content="Build your casting resume for acting, commercials and dubbing on your iPhone, with 7 styles and the details each country asks for. Your info and photos stay on your phone, and only there.">
 <link rel="canonical" href="https://cvactor.com/en/">
 <link rel="alternate" hreflang="es" href="https://cvactor.com/">
 <link rel="alternate" hreflang="pt-BR" href="https://cvactor.com/pt/">
 <link rel="alternate" hreflang="en" href="https://cvactor.com/en/">
-<link rel="icon" href="/icon.png">
-<link rel="apple-touch-icon" href="/icon.png">
-<style>
-:root{--bg:#F6F5F2;--surface:#FFFFFF;--ink:#0B0B0B;--muted:#6B6964;--line:#E2DFDA;--blue:#2626FF}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-a{color:var(--blue)}
-.wrap{max-width:720px;margin:0 auto;padding:0 20px}
-header{border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:700;letter-spacing:-.01em}
-.brand img{width:32px;height:32px;border-radius:8px}
-.langs{display:flex;gap:4px;font-size:14px}
-.langs a{color:var(--muted);text-decoration:none;padding:4px 8px;border-radius:6px}
-.langs a[aria-current]{color:var(--ink);background:var(--surface);font-weight:600}
-main{padding:48px 0 64px}
-h1{font-size:clamp(30px,6vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 16px}
-h2{font-size:20px;line-height:1.3;margin:40px 0 8px}
-h3{font-size:17px;margin:24px 0 4px}
-p{margin:0 0 12px}
-.lead{font-size:19px;color:var(--muted);max-width:36em}
-.bar{width:56px;height:6px;background:var(--blue);margin:0 0 24px}
-.badge{display:inline-block;margin-top:24px;padding:12px 20px;border-radius:999px;background:var(--ink);color:#fff;font-weight:600;font-size:15px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin:24px 0}
-.card p:last-child{margin:0}
-.mail{font-size:20px;font-weight:600;word-break:break-all}
-.meta{color:var(--muted);font-size:14px}
-footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--muted)}
-footer nav{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:8px}
-footer a{color:var(--muted)}
-</style>
+<link rel="alternate" hreflang="x-default" href="https://cvactor.com/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CV Actor">
+<meta property="og:url" content="https://cvactor.com/en/">
+<meta property="og:title" content="CV Actor · Your acting resume, ready in minutes">
+<meta property="og:description" content="Build your casting resume for acting, commercials and dubbing on your iPhone, with 7 styles and the details each country asks for. Your info and photos stay on your phone, and only there.">
+<meta property="og:image" content="https://cvactor.com/img/en/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2626FF">
+<link rel="icon" href="/landing/media/icon.png">
+<link rel="apple-touch-icon" href="/landing/media/icon.png">
+<script>
+/* Antes de pintar: marca que hay JS, aplica ?estatico=1 y ?launch=live (solo revisión). */
+(function(d){var h=d.documentElement,q=location.search;h.className+=' js';
+if(/[?&]estatico=1/.test(q))h.className+=' static';
+setTimeout(function(){if(!window.__cvE)h.className+=' static';},3000);/* seguro: si el JS no cargó, todo visible */})(document);
+</script>
+<link rel="stylesheet" href="/landing/css/site.css">
 </head>
 <body>
-<header><div class="wrap">
-<a class="brand" href="/en/"><img src="/icon.png" alt="">CV Actor</a>
-<nav class="langs" aria-label="Idioma / Language"><a href="/" lang="es">ES</a><a href="/pt/" lang="pt-BR">PT</a><a href="/en/" lang="en" aria-current="page">EN</a></nav>
-</div></header>
-<main><div class="wrap">
-<div class="bar"></div>
-<h1>Your acting resume, ready in minutes.</h1>
-<p class="lead">Build your casting resume for acting, commercials and voiceover on your iPhone, with 7 styles and the details each country asks for. No account: your data and photos stay on your phone.</p>
-<span class="badge">Coming soon to the App Store</span>
-</div></main>
-<footer><div class="wrap">
-<nav><a href="/en/support/">Support</a><a href="/en/privacy/">Privacy</a><a href="/en/terms/">Terms</a><a href="mailto:hola@cvactor.com">hola@cvactor.com</a></nav>
-<div>© 2026 Inés Aguiar · Uruguay</div>
-</div></footer>
+<a class="skip" href="#contenido">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="nav__in">
+    <a class="logo" href="#top" aria-label="CV Actor, home">
+      <span>CV—ACTOR</span>
+    </a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#estilos">Styles</a>
+      <a href="#como">How it works</a>
+      <a href="#mercados">Countries</a>
+      <a href="#planes">Plans</a>
+      <a href="#preguntas">FAQ</a>
+    </nav>
+    <div class="nav__end">
+      <details class="lang">
+        <summary aria-label="Idioma / Language">
+          <svg class="lang__globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 3.9 5.700 3.900 9s-1.300 6.300-3.900 9c-2.600-2.700-3.900-5.700-3.900-9S9.400 5.700 12 3z"/></g></svg>
+          <span class="lang__cur"><span data-l="es">ES</span><span data-l="pt">PT</span><span data-l="en">EN</span></span>
+          <svg class="lang__chev" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2.500 4.500 6 8l3.500-3.500" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </summary>
+        <nav class="lang__menu" aria-label="Idioma / Language">
+          <a href="/" lang="es">Español</a>
+          <a href="/pt/" lang="pt-BR">Português</a>
+          <a href="/en/" lang="en" aria-current="page">English</a>
+        </nav>
+      </details>
+      <span class="pill pill--blue pill--sm only-soon">Coming soon</span>
+      <a class="pill pill--blue pill--sm only-live js-store" href="/en/">Download</a>
+    </div>
+  </div>
+</header>
+
+<main id="contenido">
+
+<section class="hero" id="top" aria-labelledby="hero-t">
+  <div class="hero__card">
+    <picture class="hero__bg">
+      <source media="(max-width:899px)" srcset="/landing/media/portada-modelo-m.webp" width="1000" height="1400">
+      <img src="/landing/media/portada-modelo.webp" width="2200" height="1240" alt="" fetchpriority="high">
+    </picture>
+    <div class="hero__text">
+      <h1 id="hero-t" class="hero__title split">Your acting resume, ready in minutes.</h1>
+      <p class="hero__lead rise">Build your resume for acting, commercials and dubbing right on your iPhone, with 7&nbsp;styles and the details each country asks for. Your info and photos stay on your phone, and only there.</p>
+      <div class="cta rise">
+        <span class="appicon"><img src="/landing/media/icon.png" width="64" height="64" alt="CV Actor icon"></span>
+        <span class="pill pill--white pill--lg only-soon">Coming soon to the App Store</span>
+        <a class="pill pill--white pill--lg pill--ios only-live js-store" href="/en/"><svg class="apple" viewBox="0 0 384 512" width="18" height="22" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.900-47.200-41.700-84.700-44.600-35.500-2.800-74.300 20.700-88.500 20.700-15 0-49.400-19.700-76.400-19.700C63.300 141.200 4 184.800 4 273.500q0 39.300 14.400 81.200c12.800 36.700 59 126.700 107.200 125.200 25.200-.6 43-17.900 75.800-17.900 31.800 0 48.300 17.900 76.400 17.900 48.600-.7 90.400-82.500 102.600-119.300-65.200-30.700-61.700-90-61.700-91.900zm-56.600-164.200c27.300-32.400 24.800-61.900 24-72.500-24.100 1.400-52 16.400-67.900 34.900-17.500 19.800-27.800 44.300-25.600 71.900 26.100 2 49.900-11.400 69.500-34.300z"/></svg><span>Download on iOS</span></a>
+        <span class="qr only-live"><img src="/landing/media/qr.svg" width="88" height="88" alt="QR code to download CV Actor from the App Store"><span>Scan it with your iPhone camera</span></span>
+      </div>
+    </div>
+
+    <div class="hero__stage" aria-hidden="false">
+      <div class="phone phone--hero" data-par="0.08">
+        <video class="phone__video" autoplay muted loop playsinline preload="auto" poster="/landing/media/pantalla-estilos.webp" width="600" height="1304" aria-label="The app switching Renata Solís’s resume between the Classic, Pop Art and Avant-garde styles">
+          <source src="/landing/media/pantalla-estilos.mp4" type="video/mp4">
+        </video>
+        <img class="phone__frame" src="/landing/media/marco.png" width="720" height="1494" alt="">
+      </div>
+      <span class="chip chip--a" data-par="-0.5">Aura</span>
+      <span class="chip chip--b" data-par="-0.35">Pop Art</span>
+      <span class="chip chip--c chip--on" data-par="-0.2">Classic</span>
+      <span class="chip chip--pdf" data-par="0.25"><i></i><span><b>PDF ready</b><small>Share PDF</small></span></span>
+    </div>
+  </div>
+  <p class="hero__foot">iPhone only. <span class="only-soon">Landing on the App Store very soon.</span></p>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>Acting</span><b></b><span>Commercials</span><b></b><span>Dubbing &amp; voice</span><b></b><span>Mexico</span><b></b><span>Brazil</span><b></b><span>United States</span><b></b><span>Argentina</span><b></b><span>Uruguay</span><b></b><span>United Kingdom</span><b></b><span>Español · Português · English</span><b></b>
+    <span>Acting</span><b></b><span>Commercials</span><b></b><span>Dubbing &amp; voice</span><b></b><span>Mexico</span><b></b><span>Brazil</span><b></b><span>United States</span><b></b><span>Argentina</span><b></b><span>Uruguay</span><b></b><span>United Kingdom</span><b></b><span>Español · Português · English</span><b></b>
+  </div>
+</div>
+
+<section class="what wrap" aria-labelledby="what-t">
+  <div class="what__grid">
+    <div>
+      <h2 id="what-t" class="what__text lit">You bring your info, your credits and your photos. The app turns them into your casting resume, with <em>7&nbsp;styles</em> and what <em>each country</em> asks for. No design skills needed.</h2>
+      <dl class="facts">
+        <div class="rise"><dt>7</dt><dd>styles, in color or black and white</dd></div>
+        <div class="rise"><dt>3</dt><dd>profiles: acting, commercials and dubbing</dd></div>
+        <div class="rise"><dt>6</dt><dd>countries, each with its own requirements</dd></div>
+        <div class="rise"><dt>3</dt><dd>languages: Spanish, Portuguese and English</dd></div>
+      </dl>
+    </div>
+    <figure class="what__tile">
+      <img class="what__sheet" data-par="-0.12" src="/landing/media/en/hoja-editorial.webp" width="900" height="1165" loading="lazy" alt="One-page resume of Jordan Hayes, a film, TV and stage actor, in the Classic style">
+      <img class="obj obj--tarjeta" data-par="0.18" src="/landing/media/mano-tarjeta.webp" width="961" height="669" loading="lazy" alt="">
+      <figcaption class="tag">Classic style · 1 page</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="styles" id="estilos" aria-labelledby="styles-t">
+  <div class="styles__pin">
+    <div class="styles__head wrap">
+      <div>
+        <h2 id="styles-t" class="h-xl split">Pick your style. Change it anytime.</h2>
+      </div>
+      <p class="styles__lead">Switch styles and your resume redesigns itself instantly, with nothing to retype. Every style comes in color or black and white.</p>
+    </div>
+    <div class="styles__rail" tabindex="0" aria-label="The seven resume styles">
+      <ol class="styles__track">
+        <li class="sc sc--paper"><img src="/landing/media/en/hoja-editorial.webp" width="900" height="1165" loading="lazy" alt="Jordan Hayes’s resume in the Classic style"><h3>Classic</h3></li>
+        <li class="sc sc--pink"><img src="/landing/media/en/hoja-pop.webp" width="900" height="1165" loading="lazy" alt="Jordan Hayes’s resume in the Pop Art style"><h3>Pop Art</h3></li>
+        <li class="sc sc--ink"><img src="/landing/media/en/hoja-abanico.webp" width="900" height="1165" loading="lazy" alt="Jordan Hayes’s resume in the Avant-garde style"><h3>Avant-garde</h3></li>
+        <li class="sc sc--light"><img src="/landing/media/en/hoja-studio.webp" width="900" height="1165" loading="lazy" alt="Jordan Hayes’s resume in the Bauhaus style"><h3>Bauhaus</h3></li>
+        <li class="sc sc--white"><img src="/landing/media/en/hoja-galeria.webp" width="900" height="1165" loading="lazy" alt="Jordan Hayes’s resume in the Gallery style"><h3>Gallery</h3></li>
+        <li class="sc sc--deep"><img src="/landing/media/en/hoja-contraste.webp" width="900" height="1165" loading="lazy" alt="Jordan Hayes’s resume in the Manifesto style"><h3>Manifesto</h3></li>
+        <li class="sc sc--sand"><img src="/landing/media/en/hoja-aura.webp" width="900" height="1165" loading="lazy" alt="Jordan Hayes’s resume in the Aura style"><h3>Aura</h3></li>
+      </ol>
+    </div>
+    <img class="obj obj--anillo" data-par="-0.2" src="/landing/media/mano-anillo.webp" width="1000" height="882" loading="lazy" alt="">
+  </div>
+</section>
+
+<section class="how wrap" id="como" aria-labelledby="how-t">
+  <header class="sec-head">
+    <h2 id="how-t" class="h-xl split">Choose. Add. Send.</h2>
+  </header>
+  <div class="how__grid">
+    <div class="how__stick">
+      <div class="how__panel">
+        <div class="phone phone--how">
+          <video class="phone__video is-on" data-step="0" autoplay muted loop playsinline preload="metadata" poster="/landing/media/pantalla-estilos.webp" width="600" height="1304" aria-label="Step 1 in the app: choosing your resume style">
+            <source src="/landing/media/pantalla-estilos.mp4" type="video/mp4">
+          </video>
+          <video class="phone__video" data-step="1" muted loop playsinline preload="none" poster="/landing/media/pantalla-miscv.webp" width="600" height="1304" aria-label="Step 2 in the app: the My resumes list, with acting, commercials and dubbing resumes">
+            <source src="/landing/media/pantalla-miscv.mp4" type="video/mp4">
+          </video>
+          <video class="phone__video" data-step="2" muted loop playsinline preload="none" poster="/landing/media/pantalla-compartir.webp" width="600" height="1304" aria-label="Step 3 in the app: tapping Share PDF and choosing who to send it to">
+            <source src="/landing/media/pantalla-compartir.mp4" type="video/mp4">
+          </video>
+          <img class="phone__frame" src="/landing/media/marco.png" width="720" height="1494" alt="">
+        </div>
+        <img class="obj obj--copa" src="/landing/media/mano-copa.webp" width="671" height="1000" loading="lazy" alt="">
+        <ol class="how__dots" aria-hidden="true"><li class="is-on"></li><li></li><li></li></ol>
+      </div>
+    </div>
+    <ol class="steps">
+      <li class="step is-on" data-step="0">
+        <h3>1. Choose.</h3>
+        <p>One of 7 styles, made for casting.</p>
+      </li>
+      <li class="step" data-step="1">
+        <h3>2. Add.</h3>
+        <p>Your info, credits and photos, step by step on your phone. You fill in each field and the layout takes care of itself.</p>
+      </li>
+      <li class="step" data-step="2">
+        <h3>3. Send.</h3>
+        <p>Your resume as a PDF, to anyone you want: by WhatsApp, by email, or saved for later.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="profiles wrap" aria-labelledby="prof-t">
+  <header class="sec-head sec-head--split">
+    <div>
+      <h2 id="prof-t" class="h-xl split">Acting, commercials and dubbing.</h2>
+    </div>
+    <p class="sec-lead">Choose your profile and the app asks for exactly what casting looks for in that field. With the paid plan, you get a separate resume for each one.</p>
+  </header>
+  <div class="mosaic">
+    <article class="pf pf--ink rise">
+      <div class="pf__text"><h3>Acting</h3><p>For film, TV and theater.</p></div>
+      <img class="pf__sheet" data-par="-0.1" src="/landing/media/en/hoja-editorial.webp" width="900" height="1165" loading="lazy" alt="Jordan Hayes’s acting resume">
+      <img class="obj obj--lentes" data-par="0.2" src="/landing/media/mano-lentes.webp" width="1000" height="668" loading="lazy" alt="">
+    </article>
+    <article class="pf pf--blue rise">
+      <div class="pf__text"><h3>Commercials</h3><p>With what a commercial casting asks for, models included.</p></div>
+      <img class="pf__sheet" data-par="-0.1" src="/landing/media/en/hoja-publicidad.webp" width="760" height="984" loading="lazy" alt="Jordan Hayes’s commercials resume">
+      <img class="obj obj--perfume" data-par="0.25" src="/landing/media/perfume.webp" width="627" height="597" loading="lazy" alt="">
+    </article>
+    <article class="pf pf--light rise">
+      <div class="pf__text"><h3>Dubbing &amp; voice</h3><p>With what they ask for when the job is your voice.</p></div>
+      <img class="pf__sheet" data-par="-0.1" src="/landing/media/en/hoja-doblaje.webp" width="760" height="984" loading="lazy" alt="Jordan Hayes’s dubbing &amp; voice resume">
+      <img class="obj obj--micro" data-par="0.18" src="/landing/media/microfono.webp" width="215" height="900" loading="lazy" alt="">
+    </article>
+  </div>
+</section>
+
+<section class="markets" id="mercados" aria-labelledby="mk-t">
+  <div class="markets__box">
+    <img class="obj obj--camara" data-par="-0.15" src="/landing/media/camara.webp" width="544" height="700" loading="lazy" alt="">
+    <header class="markets__head">
+      <h2 id="mk-t" class="h-xl split">One resume per country.</h2>
+      <p class="sec-lead">Every country asks for different things. Your resume uses their labels and their details.</p>
+    </header>
+    <div class="mk-grid">
+      <article class="mk mk--white rise"><h3>Mexico</h3><ul><li>Height, weight and build</li><li>A dedicated dubbing section</li><li>ANDA, highly valued in TV</li></ul></article>
+      <article class="mk mk--blue rise"><h3>Brazil</h3><ul><li>All in Portuguese</li><li>DRT number, required by law</li><li>Clothing and shoe sizes for wardrobe</li></ul></article>
+      <article class="mk mk--light rise"><h3>United States</h3><ul><li>Letter size, all in English</li><li>Credits with role, production and director</li><li>SAG-AFTRA or AEA, if you’re a member</li></ul></article>
+      <article class="mk mk--ink rise"><h3>Argentina</h3><ul><li>Playing age and height; no ID number or address</li><li>Independent theater with venue and director on every credit</li><li>Argentine Actors’ Association, if you’re a member</li></ul></article>
+      <article class="mk mk--white rise"><h3>Uruguay</h3><ul><li>The same resume works for the National Artists Registry</li><li>Workshops and teachers front and center</li><li>SUA, if you’re a member</li></ul></article>
+      <article class="mk mk--deep rise"><h3>United Kingdom</h3><ul><li>Playing age, Spotlight style</li><li>Training and accents front and center</li><li>Equity, if you’re a member</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="privacy" aria-labelledby="priv-t">
+  <div class="privacy__in wrap">
+    <div class="privacy__text">
+      <h2 id="priv-t" class="h-xl split">What’s yours stays on your phone.</h2>
+      <p class="privacy__lead">Your info and photos stay only on your phone, and we never see them. Getting a new iPhone? Save a copy of your resumes in the app’s Settings and open it on the new one.</p>
+      <ul class="pills">
+        <li class="rise">Open and start</li><li class="rise">All on your phone</li><li class="rise">A copy for your next iPhone</li>
+      </ul>
+      <p class="privacy__small">Only the people who get your PDF see your resume. It doesn’t show up on Google or any search engine, and we can’t see it either.</p>
+    </div>
+    <div class="privacy__stage">
+      <div class="phone phone--cut" data-par="-0.08">
+        <video class="phone__video" autoplay muted loop playsinline preload="metadata" poster="/landing/media/pantalla-privacidad.webp" width="600" height="1304" aria-label="App settings: export a backup and delete my data">
+          <source src="/landing/media/pantalla-privacidad.mp4" type="video/mp4">
+        </video>
+        <img class="phone__frame" src="/landing/media/marco.png" width="720" height="1494" alt="">
+      </div>
+    </div>
+  </div>
+  <img class="obj obj--unas" data-par="0.12" src="/landing/media/mano-unas-azules-der.webp" width="709" height="1100" loading="lazy" alt="">
+</section>
+
+<section class="band" aria-labelledby="band-t">
+  <div class="band__card">
+    <picture class="band__bg">
+      <source media="(max-width:899px)" srcset="/landing/media/retrato-azul-m.webp" width="900" height="1500">
+      <img src="/landing/media/retrato-azul.webp" width="2000" height="1375" alt="" loading="lazy">
+    </picture>
+    <div class="band__text">
+      <h2 id="band-t" class="h-xl">Your casting resume, today.</h2>
+      <p>Download CV Actor on your iPhone and build your first resume for free.</p>
+      <div class="cta">
+        <span class="pill pill--white pill--lg only-soon">Coming soon to the App Store</span>
+        <a class="pill pill--white pill--lg pill--ios only-live js-store" href="/en/"><svg class="apple" viewBox="0 0 384 512" width="18" height="22" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.900-47.200-41.700-84.700-44.600-35.500-2.800-74.300 20.700-88.500 20.700-15 0-49.400-19.700-76.400-19.700C63.300 141.200 4 184.800 4 273.500q0 39.300 14.400 81.200c12.800 36.700 59 126.700 107.200 125.200 25.200-.6 43-17.900 75.800-17.900 31.800 0 48.300 17.900 76.400 17.900 48.600-.7 90.400-82.500 102.600-119.300-65.200-30.700-61.700-90-61.700-91.900zm-56.600-164.200c27.300-32.400 24.800-61.900 24-72.500-24.100 1.400-52 16.400-67.900 34.900-17.500 19.800-27.800 44.300-25.600 71.900 26.100 2 49.900-11.400 69.500-34.300z"/></svg><span>Download on iOS</span></a>
+        <span class="qr only-live"><img src="/landing/media/qr.svg" width="88" height="88" alt="QR code to download CV Actor from the App Store"><span>Scan it with your iPhone camera</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="plans" id="planes" aria-labelledby="plans-t">
+  <div class="wrap">
+    <header class="sec-head sec-head--center">
+      <h2 id="plans-t" class="h-xl split">One free plan. One with it all.</h2>
+    </header>
+    <div class="period" role="group" aria-label="Billing period" hidden>
+      <button type="button" class="is-on" data-period="mes" aria-pressed="true">Monthly</button>
+      <button type="button" data-period="anio" aria-pressed="false">Annual</button>
+    </div>
+    <div class="plans__grid">
+      <article class="plan plan--free rise">
+        <header class="plan__head">
+          <h3 class="plan__name">Free</h3>
+          <p class="plan__price"><span class="plan__big">USD 0</span></p>
+        </header>
+        <p class="plan__sub">To build your first resume, without paying a thing.</p>
+        <ul>
+          <li>1 resume of one type: acting, commercials or dubbing</li>
+          <li>1 style of your choice, in color or black and white</li>
+          <li>1 page, in the app’s language</li>
+          <li>PDF with the CV—Actor watermark</li>
+        </ul>
+      </article>
+      <article class="plan plan--paid rise">
+        <header class="plan__head">
+          <h3 class="plan__name">Paid plan</h3>
+          <p class="plan__price">
+            <span class="plan__opt" data-opt="mes"><span class="plan__big">USD 12.99</span><span class="plan__per">a month</span></span>
+            <span class="plan__opt plan__opt--alt" data-opt="anio"><span class="plan__big">USD 129.99</span><span class="plan__per">a year</span></span>
+          </p>
+        </header>
+        <p class="plan__sub"><span data-opt="mes">Billed every month. Cancel anytime.</span><span class="plan__opt--alt" data-opt="anio">Billed once a year. Cancel anytime.</span></p>
+        <ul>
+          <li><b>All 7 styles</b>, in color or black and white</li>
+          <li><b>A separate resume</b> for acting, commercials or dubbing</li>
+          <li><b>1 or 2 pages</b>, in Spanish, Portuguese and English</li>
+          <li><b>Change it anytime</b>, no design skills needed</li>
+          <li><b>Unlimited PDFs</b> to save or send by WhatsApp or email</li>
+        </ul>
+      </article>
+    </div>
+    <p class="note">Cancel anytime from your iPhone’s subscription settings.</p>
+  </div>
+</section>
+
+<section class="faq wrap" id="preguntas" aria-labelledby="faq-t">
+  <header class="faq__head">
+    <h2 id="faq-t" class="h-xl split">Questions? Read on.</h2>
+    <img class="obj obj--faq" data-par="0.12" data-max="40" src="/landing/media/mano-anteojos.webp" width="1100" height="933" loading="lazy" alt="">
+  </header>
+  <div class="faq__list">
+    <details><summary>Do I need design skills?</summary><div><p>No. You fill in your info step by step and the layout takes care of itself, in the style you choose.</p></div></details>
+    <details><summary>Does it work for dubbing and commercials?</summary><div><p>Yes. Choose your profile (acting, commercials, or dubbing &amp; voice) and the app asks for exactly what each casting looks for.</p></div></details>
+    <details><summary>Which countries does it work in?</summary><div><p>Mexico, Brazil, the United States, Argentina, Uruguay and the United Kingdom. Your resume uses the labels and details each one asks for.</p></div></details>
+    <details><summary>Does it work on Android?</summary><div><p>No. CV Actor is for iPhone only.</p></div></details>
+    <details><summary>Can I change styles later?</summary><div><p>Yes, anytime. There’s nothing to retype: your resume redesigns itself instantly.</p></div></details>
+    <details><summary>Who sees my resume?</summary><div><p>Only the people who get your PDF. It doesn’t show up on Google or any search engine, and we can’t see it either.</p></div></details>
+    <details><summary>Where is my data stored?</summary><div><p>Only on your phone, and we never see it. Getting a new iPhone? Save a copy of your resumes in the app’s Settings and open it on the new one.</p></div></details>
+    <details><summary>How do I delete my data?</summary><div><p>In the app’s Settings, the “Delete my data” option removes everything. Deleting the app from your iPhone removes everything too. We don’t keep a copy, so it can’t be recovered afterwards. Heads up: deleting your data or the app doesn’t cancel the paid plan; you do that from your iPhone’s subscription settings.</p></div></details>
+    <details><summary>What do I need to translate my resume?</summary><div><p>An iPhone running iOS 18 or later. iOS is your phone’s software version, not the model: you can check it in Settings → General → About.</p></div></details>
+    <details><summary>Does the PDF carry any branding?</summary><div><p>On the free plan, the PDF comes with the CV—Actor mark. On the paid plan, it comes without it.</p></div></details>
+    <details><summary>Can I switch from the free plan to the paid one, or back?</summary><div><p>Yes. You can move from free to paid anytime in the app, and you keep everything you’ve already entered. If you cancel the paid plan, you go back to the free one when the period you paid for ends: your resumes stay on your phone.</p></div></details>
+    <details><summary>How do I cancel?</summary><div><p>Anytime, from the App Store subscriptions on your iPhone. You keep the paid plan until the end of the period you paid for, and your resumes stay on your phone.</p></div></details>
+  </div>
+</section>
+
+<section class="final" aria-labelledby="final-t">
+  <div class="final__card">
+    <img class="obj obj--reloj2" data-par="0.2" src="/landing/media/mano-reloj.webp" width="1100" height="931" loading="lazy" alt="">
+    <img class="obj obj--labial2" data-par="-0.25" data-max="40" src="/landing/media/labial.webp" width="277" height="900" loading="lazy" alt="">
+    <h2 id="final-t" class="final__title split">Your next audition starts here.</h2>
+    <div class="cta cta--center">
+      <span class="pill pill--white pill--lg only-soon">Coming soon to the App Store</span>
+      <a class="pill pill--white pill--lg pill--ios only-live js-store" href="/en/"><svg class="apple" viewBox="0 0 384 512" width="18" height="22" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.900-47.200-41.700-84.700-44.600-35.500-2.800-74.300 20.700-88.500 20.700-15 0-49.400-19.700-76.400-19.700C63.300 141.200 4 184.800 4 273.500q0 39.300 14.400 81.200c12.800 36.700 59 126.700 107.200 125.200 25.200-.6 43-17.900 75.800-17.900 31.800 0 48.300 17.900 76.400 17.900 48.600-.7 90.400-82.500 102.600-119.300-65.200-30.700-61.700-90-61.700-91.900zm-56.600-164.200c27.300-32.400 24.800-61.900 24-72.500-24.100 1.400-52 16.400-67.900 34.900-17.500 19.800-27.800 44.300-25.600 71.900 26.100 2 49.900-11.400 69.500-34.300z"/></svg><span>Download on iOS</span></a>
+      <span class="qr only-live"><img src="/landing/media/qr.svg" width="88" height="88" alt="QR code to download CV Actor from the App Store"><span>Scan it with your iPhone camera</span></span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__in wrap">
+    <div class="foot__brand">
+      <span class="logo logo--foot"><span class="appicon appicon--sm"><img src="/landing/media/icon.png" width="64" height="64" alt=""></span><span>CV—ACTOR</span></span>
+      <p>Your casting resume, right from your iPhone.</p>
+    </div>
+    <nav class="foot__col" aria-label="Legal and help">
+      <a href="/en/support/">Support</a>
+      <a href="/en/privacy/">Privacy</a>
+      <a href="/en/terms/">Terms</a>
+      <a href="mailto:hola@cvactor.com">hola@cvactor.com</a>
+    </nav>
+    <nav class="foot__col" aria-label="Idioma / Language">
+      <a href="/" lang="es">Español</a>
+      <a href="/pt/" lang="pt-BR">Português</a>
+      <a href="/en/" lang="en" aria-current="page">English</a>
+    </nav>
+    <div class="foot__store">
+      <span class="pill pill--outline only-soon">Coming soon to the App Store</span>
+      <a class="pill pill--blue pill--lg pill--ios only-live js-store" href="/en/"><svg class="apple" viewBox="0 0 384 512" width="18" height="22" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.900-47.200-41.700-84.700-44.600-35.500-2.800-74.300 20.700-88.500 20.700-15 0-49.400-19.700-76.400-19.700C63.300 141.200 4 184.800 4 273.500q0 39.300 14.400 81.200c12.800 36.700 59 126.700 107.200 125.200 25.200-.6 43-17.900 75.800-17.900 31.800 0 48.300 17.900 76.400 17.900 48.600-.7 90.400-82.500 102.600-119.300-65.200-30.700-61.700-90-61.700-91.900zm-56.600-164.200c27.300-32.400 24.800-61.900 24-72.500-24.100 1.400-52 16.400-67.900 34.900-17.500 19.800-27.800 44.300-25.600 71.900 26.100 2 49.900-11.400 69.500-34.300z"/></svg><span>Download on iOS</span></a>
+    </div>
+  </div>
+  <div class="foot__base wrap"><span>Copyright © 2026 CV—ACTOR. All rights reserved.</span><span>cvactor.com</span></div>
+  <div class="foot__mark" aria-hidden="true">CV—ACTOR</div>
+</footer>
+
+<aside class="float-qr only-live" aria-label="Download the app">
+  <p>Get it on your iPhone</p>
+  <img src="/landing/media/qr.svg" width="96" height="96" alt="QR code to download CV Actor from the App Store">
+  <button type="button" class="float-qr__x">Close</button>
+</aside>
+
+<script src="/landing/js/site.js" defer></script>
 </body>
 </html>
