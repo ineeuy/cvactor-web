@@ -81,7 +81,6 @@ a.pill:active{transform:scale(.96)}
 .nav__links a{text-decoration:none;font-size:15px;font-weight:500;padding:9px 14px;border-radius:999px;transition:background .25s}
 .nav__links a:hover{background:var(--blue-l)}
 .nav__end{display:flex;align-items:center;gap:10px;margin-left:auto}
-.nav__links+.nav__end{margin-left:8px}
 .lang{position:relative}
 .lang summary{list-style:none;display:flex;align-items:center;gap:7px;height:36px;padding:0 12px 0 11px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.7);color:var(--ink);cursor:pointer;-webkit-user-select:none;user-select:none;transition:background .25s,border-color .25s}
 .lang summary::-webkit-details-marker{display:none}
@@ -99,7 +98,7 @@ a.pill:active{transform:scale(.96)}
 .lang__menu a[aria-current]::after{content:"";width:6px;height:11px;margin-right:4px;border:solid var(--blue);border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
 @keyframes lang-in{from{opacity:0;transform:translateY(-4px)}}
 @media (prefers-reduced-motion:reduce){.lang__menu{animation:none}}
-@media (min-width:1080px){.nav__links{display:flex}}
+@media (min-width:1080px){.nav__links{display:flex}.nav__links+.nav__end{margin-left:8px}}
 @media (max-width:420px){.logo span{letter-spacing:.22em;font-size:13px}.nav__in{gap:10px}.nav .pill--sm{padding:9px 12px;font-size:13px}}
 
 .hero{padding:6px 12px 0}
